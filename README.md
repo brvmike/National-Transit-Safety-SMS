@@ -4,7 +4,8 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)
 
-**Author:** Chinonso Eziefule  
+**Author:** Chinonso Eziefule
+**Live Interactive Demo:** [National Transit Worker Safety Risk Dashboard](https://national-transit-safety-sms.streamlit.app)
 **Companion Industry Publication:** *"Using a data-driven framework to reduce transit worker fatalities"*, *Mass Transit* (2026)  
 **Technical Documentation:** [`WHITEPAPER.pdf`](./WHITEPAPER.pdf)
 
