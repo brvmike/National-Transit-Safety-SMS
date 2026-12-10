@@ -118,7 +118,7 @@ streamlit run app.py
 
 If you reference this framework, codebase, or accompanying technical white paper in research, agency benchmarking, or policy work, please use the **"Cite this repository"** button on GitHub or cite as:
 
-> Eziefule, C. (2026). *National Transit Worker Safety Risk SMS Dashboard: An Open-Source Explainable AI Framework for FTA General Directive 24-1* (Version 1.0.0) [Computer software]. GitHub. https://github.com/brvmike/National-Transit-Safety-SMS
+> Eziefule, C. (2026). *National Transit Worker Safety Risk SMS Dashboard: An Open-Source Explainable AI Framework for FTA General Directive 24-1* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25030056
 
 ## License
 
