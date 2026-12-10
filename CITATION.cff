@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or technical white paper, please cite it using the metadata below."
+type: software
+title: "National Transit Worker Safety Risk SMS Dashboard"
+version: 1.0.0
+date-released: "2026-12-09"
+repository-code: "https://github.com/brvmike/National-Transit-Safety-SMS"
+abstract: "An open-source Python ETL, XGBoost predictive modeling, and SHAP explainable AI Safety Management System (SMS) framework built on live federal National Transit Database (NTD) records to support FTA General Directive 24-1 and PTASP compliance."
+authors:
+  - family-names: "Eziefule"
+    given-names: "Chinonso"
+keywords:
+  - "Public Transit Safety"
+  - "Safety Management System"
+  - "FTA General Directive 24-1"
+  - "National Transit Database"
+  - "Explainable AI"
+  - "SHAP"
+  - "XGBoost"
