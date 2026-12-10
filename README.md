@@ -1,5 +1,6 @@
 # National Transit Worker Safety Risk SMS Dashboard
 
+<!-- Replace the badge below after minting your Zenodo DOI -->
 <!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)
@@ -62,3 +63,64 @@ This pipeline transitions public transit safety monitoring from legacy, manual s
 ├── LICENSE                             # MIT License
 └── data/                               # Isolated Reference Directory
     └── 2024_Agency_Information.csv     # Local Static Master Reference Metadata
+```
+
+---
+
+## Federal Compliance & Industry Impact
+
+This framework demonstrates a transparent, repeatable architecture enabling mid-to-large U.S. transit agencies to align with federal data-driven Safety Management System (SMS) mandates without requiring dedicated internal machine learning infrastructure.
+
+---
+
+## Local Installation & Execution
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/brvmike/National-Transit-Safety-SMS.git](https://github.com/brvmike/National-Transit-Safety-SMS.git)
+cd National-Transit-Safety-SMS
+```
+
+### 2. Configure Local Reference Data
+The pipeline streams live incident logs from the federal NTD API and anchors them geographically using the annual agency metadata table:
+1. Create a `data/` directory in the project root.
+2. Download the **2024 Annual Database Agency Information** CSV from the FTA National Transit Database.
+3. Save the file as `data/2024_Agency_Information.csv`.
+
+### 3. Install Dependencies
+Ensure **Python 3.10 or higher** is installed, then run:
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Configure Azure SQL Credentials
+Update the Azure SQL connection block in `ingest_ntd_data.py`, `train_risk_model.py`, and `app.py` with your active server credentials *(recommended: load via environment variables rather than committing credentials to source control)*:
+```python
+server = 'your-transit-server.database.windows.net'
+database = 'TransitSafetyDB'
+username = 'your_username'
+password = 'your_password'
+```
+
+### 5. Run the Ingestion Pipeline & Model Training
+```bash
+python ingest_ntd_data.py
+python train_risk_model.py
+```
+
+### 6. Launch the Dashboard
+```bash
+streamlit run app.py
+```
+
+---
+
+## Citation
+
+If you reference this framework, codebase, or accompanying technical white paper in research, agency benchmarking, or policy work, please use the **"Cite this repository"** button on GitHub or cite as:
+
+> Eziefule, C. (2026). *National Transit Worker Safety Risk SMS Dashboard: An Open-Source Explainable AI Framework for FTA General Directive 24-1* (Version 1.0.0) [Computer software]. GitHub. https://github.com/brvmike/National-Transit-Safety-SMS
+
+## License
+
+This project is released under the [MIT License](./LICENSE).
